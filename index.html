@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!------------------------------------------------ head ----------------------------------------------------------->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Runway</title>
+
+    <!---------------------------------------- Link Swiper's CSS ----------------------------------------------------->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!------------------------------------------- bootstrap css  ------------------------------------------------------>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/brands.min.css"
+        integrity="sha512-mXqwRsOznG7CS37KA7CLR1Fc72gfOgp7r8xaVdBKoBKhitcKI/mK+IamtZUf+FAkufXOvVTESu9lPsoQc+kFxg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/fontawesome.min.css"
+        integrity="sha512-J2Gce+WmOttffHOrVKLTlzxIalPXUMDbSfn5ADqp8Vj9EngnjNHr+jjiL3ZB8muEzo+K51gU10X+0eGqGNL7QA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/regular.min.css"
+        integrity="sha512-wwQ/gaGbUFM5xDtqajxQCwISzM1GWLK1T3Ml4ZIIrQ3AciO7bDi9eRynkzdpXwiwGBmdpCgZqfVYeZu5UjVeCw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/solid.min.css"
+        integrity="sha512-SRwBRtvmT+LZLST1GBrRec8GROqtjKU1NK23RKSpdL6IRzn2xPeOfBYSeIlc/9iXYagKB5IX6MyKZF1nq4a1fw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./style/style.css">
+
+    <!------------------------------------------- font awesome cdn ------------------------------------------------------->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/brands.min.css"
+        integrity="sha512-mXqwRsOznG7CS37KA7CLR1Fc72gfOgp7r8xaVdBKoBKhitcKI/mK+IamtZUf+FAkufXOvVTESu9lPsoQc+kFxg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!------------------------------------------------ aos link ---------------------------------------------------------->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!------------------------------------------------ fab icon ----------------------------------------------------------->
+    <link rel="apple-touch-icon" sizes="180x180" href="./fav/android-chrome-192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./fav/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./fav/favicon-16x16.png">
+    <link rel="manifest" href="./fav/site.webmanifest">
+
+    <!------------------------------------------------- css link ---------------------------------------------------------->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<!------------------------------------------------------- body ------------------------------------------------------------>
+
+<body>
+    <!-------------------------------------------------- header ----------------------------------------------------------->
+    <header>
+        <!---------------------------------------------- navbar ------------------------------------------------------------>
+        <div class="nav_position" id="navbar_position">
+            <nav class="navbar navbar-expand-lg bg-light">
+                <div class="container">
+                    <div class="navbar_brand d-flex">
+                        <a href="#"><i class="fa fa-car navbar-brand" aria-hidden="true"
+                                style="color: #2192e8;"></i></a>
+                        <a href="#" style="text-decoration: none;">
+                            <h2 style="color: white;  font-weight: 700;"><span class="text-dark">Runway</span></h2>
+                        </a>
+                    </div>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link active" href="#">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">About Us</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Services</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Gallery</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Our Team</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Pricing</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Contact</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!--------------------------------------------------- main -------------------------------------------------------------->
+    <main>
+        <!------------------------------------------------ banner ------------------------------------------------------>
+        <section class="banner">
+            <div class="container">
+                <p class="mb-1">Love Your Car</p>
+                <h1>FAST CARWASH</h1>
+                <a href="#" class="btn btn-primary btn-lg">Our Services</a>
+            </div>
+        </section>
+
+        <!-------------------------------------------------- about ----------------------------------------------------->
+        <section class="bg-primary section_padding">
+            <div class="container">
+                <div class="row text-center ">
+                    <div class="col">
+                        <h2 class="section_heading text-white">ABOUT RUNWAY</h2>
+                        <p class="lead text-white section_text">Lorem ipsum dolor sit amet, consectetur adipisicing
+                            elit. Dolores
+                            quae porro consequatur aliquam, incidunt eius magni provident, doloribus omnis minus
+                            ovident, doloribus omnis minus temporibus perferendis nesciunt.
+                        </p>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-6 d-flex justify-content-center">
+                        <img src="./images/carwash.png" alt="carimg" width="58%">
+                    </div>
+                    <div class="col-lg-6">
+                        <p class="text-warning yellow_text">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                            Soluta,
+                            molestiae!</p>
+                        <p class="text-white fst-italic body_text2">Dolores quae porro consequatur aliquam, incidunt
+                            eius magni
+                            provident, doloribus omnis minus ovident</p>
+                        <p class="text-white body_text">Consectetur adipisicing elit. Dolores quae porro consequatur
+                            aliquam,
+                            incidunt fugiat. Dolores quae porro consequatur aliquam, incidunt fugiat culpa esse aute
+                            nulla. malis nulla duis fugiat</p>
+                        <ul class="p-0 ">
+                            <li class="text-white body_text">Dolores quae porro consequatur aliquam, incidunt fugiat
+                                culpa.</li>
+                            <li class="text-white body_text">Dolores quae porro consequatur aliquam, culpa esse aute
+                                nulla.</li>
+                            <li class="text-white body_text">Dolores quae porro esse aute nulla. malis nulla duis fugiat
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!----------------------------------------------------- services ----------------------------------------------->
+        <section class="services section_padding">
+            <div class="container">
+                <h2 class="section_heading">OUR SERVICES</h2>
+                <p class="text-center section_text">Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                    Dolores quae porro consequatur aliquam, incidunt fugiat culpa esse aute nulla. malis nulla
+                    duis fugiat culpa esse aute nulla ipsum velit export irure minim illum fore</p>
+            </div>
+            <div class="container text-center">
+                <div class="row">
+                    <div class="col-lg-4 mb-4">
+                        <div class="cards_content border py-5 px-5">
+                            <i class="fa-solid fa-wifi" style="color: #2192e8;"></i>
+                            <h3>Car Check</h3>
+                            <span class="text-center p5 ">Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                                Dolores quae porro consequatur aliquam, incidunt fugiat culpa esse aute nulla.</span>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 mb-4 ">
+                        <div class="cards_content py-5 px-5 border">
+                            <i class="fa-solid fa-basket-shopping" style="color: #2192e8;"></i>
+                            <h3>Car Wash</h3>
+                            <span class="text-center p5 ">Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                                Dolores quae porro consequatur aliquam, incidunt fugiat culpa esse aute nulla.</span>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 mb-4 ">
+                        <div class="cards_content border py-5 px-5">
+                            <i class="fa-solid fa-building-columns" style="color: #2192e8;"></i>
+                            <h3>Interior</h3>
+                            <span class="text-center p5 ">Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                                Dolores
+                                quae porro consequatur aliquam, incidunt fugiat culpa esse aute nulla.</span>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="row">
+                    <div class="col-lg-4 mb-4">
+                        <div class="cards_content border py-5 px-5">
+                            <i class="fa-solid fa-chart-line" style="color: #2192e8;"></i>
+                            <h3>Servicing</h3>
+                            <span class="text-center p5 ">Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                                Dolores
+                                quae porro consequatur aliquam, incidunt fugiat culpa esse aute nulla.</span>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 mb-4">
+                        <div class="cards_content border py-5 px-5">
+                            <i class="fa-solid fa-chart-pie" style="color: #2192e8;"></i>
+                            <h3>Painting</h3>
+                            <span class="text-center p5 ">Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                                Dolores quae porro consequatur aliquam, incidunt fugiat culpa esse aute nulla.</span>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 mb-4">
+                        <div class="cards_content border py-5 px-5">
+                            <i class="fa-solid fa-location-arrow" style="color: #2192e8;"></i>
+                            <h3>24/7 Support</h3>
+                            <span class="text-center p5 ">Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                                Dolores quae porro consequatur aliquam, incidunt fugiat culpa esse aute nulla.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-------------------------------------------------------- clients ------------------------------------------------>
+        <section class="clients section_padding">
+            <div class="container">
+                <div class="row">
+                    <div class="col">
+                        <h2 class="section_heading">CLIENTS</h2>
+                        <p class="section_text text-center">Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                            Dolores quae porro consequatur aliquam, incidunt fugiat culpa esse aute nulla. duis fugiat
+                            culpa esse aute nulla ipsum velit export irure minim illum fore </p>
+
+                        <!------------------------------------- Swiper ----------------------------------------------->
+                        <div class="swiper mySwiper">
+                            <div class="swiper-wrapper d-flex justify-content-between">
+                                <div class="swiper-slide d-flex justify-content-center"><img src="./images/client-1.png"
+                                        alt="1" height="50px"></div>
+                                <div class="swiper-slide d-flex justify-content-center"><img src="./images/client-2.png"
+                                        alt="2" height="50px"></div>
+                                <div class="swiper-slide d-flex justify-content-center"><img src="./images/client-3.png"
+                                        alt="3" height="50px"></div>
+                                <div class="swiper-slide d-flex justify-content-center"><img src="./images/client-4.png"
+                                        alt="4" height="50px"></div>
+                                <div class="swiper-slide d-flex justify-content-center"><img src="./images/client-5.png"
+                                        alt="5" height="50px"></div>
+                                <div class="swiper-slide d-flex justify-content-center"><img src="./images/client-6.png"
+                                        alt="6" height="50px"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!----------------------------------------------------- gallery ----------------------------------------------------->
+        <section class="gallery section_padding">
+            <div class="container">
+                <div class="row">
+                    <div class="col">
+                        <h2 class="section_heading">OUR GALLERY</h2>
+                        <p class="section_text text-center">Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                            Dolores quae porro consequatur aliquam, incidunt fugiat culpa esse aute nulla. nulla duis
+                            fugiat culpa esse aute nulla ipsum velit export irure minim illum fore</p>
+                    </div>
+                </div>
+            </div>
+            <div class="container-fluid">
+                <div class="images_gallery">
+                    <div class="row">
+                        <div class="col-lg-3 col-md-6 p-0 image_effect"><img src="./images/1.jpg" alt=""></figure>
+                        </div>
+                        <div class="col-lg-3 col-md-6 p-0 image_effect"><img src="./images/2.jpg" alt=""></figure>
+                        </div>
+                        <div class="col-lg-3 col-md-6 p-0 image_effect"><img src="./images/3.jpg" alt=""></figure>
+                        </div>
+                        <div class="col-lg-3 col-md-6 p-0 image_effect"><img src="./images/4.jpg" alt=""></figure>
+                        </div>
+                        <div class="col-lg-3 col-md-6 p-0 image_effect"><img src="./images/5.jpg" alt=""></figure>
+                        </div>
+                        <div class="col-lg-3 col-md-6 p-0 image_effect"><img src="./images/6.jpg" alt=""></figure>
+                        </div>
+                        <div class="col-lg-3 col-md-6 p-0 image_effect"><img src="./images/7.jpg" alt=""></figure>
+                        </div>
+                        <div class="col-lg-3 col-md-6 p-0 image_effect"><img src="./images/8.jpg" alt=""></figure>
+                        </div>
+                    </div>
+                </div>
+
+        </section>
+
+        <!------------------------------------------------------- testimonial ------------------------------------------------->
+        <section class="testimonial section_padding">
+            <div class="container">
+                <div class="row">
+                    <div class="col">
+                        <h2 class="section_heading">TESTIMONIAL</h2>
+                        <p class="section_text text-center">Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                            Dolores quae porro consequatur aliquam, incidunt fugiat culpa esse aute nulla. nulla duis
+                            fugiat culpa esse aute nulla ipsum velit export irure minim illum fore</p>
+                    </div>
+                </div>
+            </div>
+            <div class="container text-center">
+                <!--------------------------------------------- Swiper ---------------------------------------------->
+                <div class="swiper mySwiper swiperjs">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="testimonial_content border border-primary  py-5 px-3 mx-5 fst-italic my-2 ">
+                                <span>dolor sit amet consectetur adipisicing elit. Totam exercitationem dolorum,
+                                    provident doloremque aliquid perspiciatis laboriosam odit dolore? Sit, ipsum?</span>
+                            </div>
+                            <h4 class="text-center">Larry Hanson</h4>
+                            <span>Investor</span>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="testimonial_content border border-primary  py-5 px-3 mx-5 fst-italic my-2">
+                                <span>dolor sit amet consectetur adipisicing elit. Totam exercitationem dolorum,
+                                    provident doloremque aliquid perspiciatis laboriosam odit dolore? Sit, ipsum?</span>
+                            </div>
+                            <h4 class="text-center">Mrio James</h4>
+                            <span>CEO & Founder</span>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="testimonial_content border border-primary py-5 px-3 mx-5 fst-italic my-2">
+                                <span>dolor sit amet consectetur adipisicing elit. Totam exercitationem dolorum,
+                                    provident doloremque aliquid perspiciatis laboriosam odit dolore? Sit, ipsum?</span>
+                            </div>
+                            <h4 class="text-center ">Finton Gofnes</h4>
+                            <span>CTO</span>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="testimonial_content border border-primary py-5 px-3 mx-5 fst-italic my-2">
+                                <span>dolor sit amet consectetur adipisicing elit. Totam exercitationem dolorum,
+                                    provident doloremque aliquid perspiciatis laboriosam odit dolore? Sit, ipsum?</span>
+                            </div>
+                            <h4 class="text-center ">Marcus Kell</h4>
+                            <span>Marketing</span>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="testimonial_content border border-primary py-5 px-3 mx-5 fst-italic my-2">
+                                <span>dolor sit amet consectetur adipisicing elit. Totam exercitationem dolorum,
+                                    provident doloremque aliquid perspiciatis laboriosam odit dolore? Sit, ipsum?</span>
+                            </div>
+                            <h4 class="text-center ">Finton Gofnes</h4>
+                            <span>CTO</span>
+                        </div>
+                        <div class="swiper-slide ">
+                            <div class="testimonial_content border border-primary py-5 px-3 mx-5 fst-italic my-2">
+                                <span>dolor sit amet consectetur adipisicing elit. Totam exercitationem dolorum,
+                                    provident doloremque aliquid perspiciatis laboriosam odit dolore? Sit, ipsum?</span>
+                            </div>
+                            <h4 class="text-center ">Finton Gofnes</h4>
+                            <span>CTO</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!------------------------------------------------------- cta ---------------------------------------------------->
+        <section class="cta bg-primary my-5 py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-9">
+                        <h3 class="text-white">Get Our Service</h3>
+                        <p class="text-white body_text">Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                            Dolores quae porro consequatur aliquam, incidunt fugiat culpa esse aute nulla cupidatat non
+                            proident,
+                            sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                    </div>
+                    <div class="col-lg-3 d-flex align-items-center justify-content-end">
+                        <a href="#" class="btn btn-outline-light px-4">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!----------------------------------------------------- pricing ---------------------------------------------------->
+        <section class="pricing section_padding">
+            <div class="container">
+                <h2 class="section_heading">PRICING LIST</h2>
+                <p class="section_text text-center">Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                    Dolores quae porro consequatur aliquam, incidunt fugiat culpa esse aute nulla. nulla duis
+                    fugiat culpa esse aute nulla ipsum velit export irure minim illum fore</p>
+                <div class="row text-center">
+                    <div class="col-lg-4 mb-4">
+                        <div class="bg-body-tertiary price_card" data-aos="flip-left" data-aos-easing="linear"
+                            data-aos-duration="1500">
+                            <h3 class=" text-primary py-5">Basic</h3>
+                            <span class="price">33</span>
+                            <ul class="price_content my-5 p-0">
+                                <li class="mb-3 body_text">Car Checkup</li>
+                                <li class="mb-3 body_text">Car Wash</li>
+                                <li class="mb-3 body_text">-</li>
+                                <li class="mb-3 body_text">-</li>
+                            </ul>
+                            <a href="#" class="btn btn-outline-primary px-4 my-5"><b>Buy</b></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 mb-4">
+                        <div class="bg-body-tertiary price_card" data-aos="flip-left" data-aos-easing="linear"
+                            data-aos-duration="1500">
+                            <h3 class="text-primary py-5">Standard</h3>
+                            <span class="price">66</span>
+                            <ul class="price_content my-5">
+                                <li class="mb-3 body_text">Car Check</li>
+                                <li class="mb-3 body_text">Car Wash</li>
+                                <li class="mb-3 body_text">Interior Cleanup</li>
+                                <li class="mb-3 body_text">-</li>
+                            </ul>
+                            <a href="#" class="btn btn-primary px-4 my-5"><b>Buy</b></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 mb-4">
+                        <div class="bg-body-tertiary price_card" data-aos="flip-left" data-aos-easing="linear"
+                            data-aos-duration="1500">
+                            <h3 class="text-primary py-5">Premium</h3>
+                            <span class="price">99</span>
+                            <ul class="price_content my-5">
+                                <li class="mb-3 body_text">Car Check</li>
+                                <li class="mb-3 body_text">Car Wash</li>
+                                <li class="mb-3 body_text">Interior Cleanup</li>
+                                <li class="mb-3 body_text">Wax Coating</li>
+                            </ul>
+                            <a href="#" class="btn btn-outline-primary px-4 my-5"><b>Buy</b></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-------------------------------------------------------- our team ------------------------------------------------------->
+        <section class="team section_padding">
+            <div class="container">
+                <h2 class="section_heading">OUR TEAM</h2>
+                <p class="section_text text-center">Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                    Dolores quae porro consequatur aliquam, incidunt fugiat culpa esse aute nulla. nulla duis
+                    fugiat culpa esse aute nulla ipsum velit export irure minim illum fore</p>
+
+                <div class="row text-center">
+                    <div class="col mb-4">
+                        <div>
+                            <img src="./images/team1.jpg" alt="team1" height="100%" width="100%" class="mb-3">
+                            <h4 class="text-center">James Smith</h4>
+                            <span class="text-primary fst-italic ">Chief Executive Officer</span>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center p-2 mt-2">
+                            <div class="team_icon border px-3">
+                                <a><i class="fa-brands fa-twitter"></i></a>
+                            </div>
+                            <div class="team_icon border px-3">
+                                <a><i class="fa-brands fa-facebook-f"></i></a>
+                            </div>
+                            <div class="team_icon border px-3">
+                                <a><i class="fa-brands fa-google-plus-g"></i></a>
+                            </div>
+                            <div class="team_icon border px-3">
+                                <a><i class="fa-brands fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col mb-4">
+                        <div>
+                            <img src="./images/team2.jpg" alt="team1" height="100%" width="100%" class="mb-3">
+                            <h4 class="text-center">Michell Kellon</h4>
+                            <span class="text-primary fst-italic">Technical Manager</span>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center p-2 mt-2">
+                            <div class="team_icon border px-3">
+                                <a><i class="fa-brands fa-twitter"></i></a>
+                            </div>
+                            <div class="team_icon border px-3">
+                                <a><i class="fa-brands fa-facebook-f"></i></a>
+                            </div>
+                            <div class="team_icon border px-3">
+                                <a><i class="fa-brands fa-google-plus-g"></i></a>
+                            </div>
+                            <div class="team_icon border px-3">
+                                <a><i class="fa-brands fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col mb-4">
+                        <div>
+                            <img src="./images/team3.jpg" alt="team1" height="100%" width="100%" class="mb-3">
+                            <h4 class="text-center">French Lincon</h4>
+                            <span class="text-primary fst-italic">Financial Manager</span>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center p-2 mt-2">
+                            <div class="team_icon border px-3">
+                                <a><i class="fa-brands fa-twitter"></i></a>
+                            </div>
+                            <div class="team_icon border px-3">
+                                <a><i class="fa-brands fa-facebook-f"></i></a>
+                            </div>
+                            <div class="team_icon border px-3">
+                                <a><i class="fa-brands fa-google-plus-g"></i></a>
+                            </div>
+                            <div class="team_icon border px-3">
+                                <a><i class="fa-brands fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col mb-4">
+                        <div>
+                            <img src="./images/team4.jpg" alt="team1" height="100%" width="100%" class="mb-3">
+                            <h4 class="text-center">Amanda Jepson</h4>
+                            <span class="text-primary fst-italic">Accountant</span>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center p-2 mt-2">
+                            <div class="team_icon border px-3">
+                                <a><i class="fa-brands fa-twitter"></i></a>
+                            </div>
+                            <div class="team_icon border px-3">
+                                <a><i class="fa-brands fa-facebook-f"></i></a>
+                            </div>
+                            <div class="team_icon border px-3">
+                                <a><i class="fa-brands fa-google-plus-g"></i></a>
+                            </div>
+                            <div class="team_icon border px-3">
+                                <a><i class="fa-brands fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!---------------------------------------------------------- contact us ---------------------------------------------------->
+        <section class="contact_us">
+            <div class="container">
+                <div class="row">
+                    <div class="col">
+                        <h2 class="section_heading">CONTACT US</h2>
+                        <p class="section_text text-center">Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                            Dolores quae porro consequatur aliquam, incidunt fugiat culpa esse aute nulla. nulla duis
+                            fugiat culpa esse aute nulla ipsum velit export irure minim illum fore</p>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-6 mb-2">
+                        <dl>
+                            <dt><i class="fa-solid fa-location-dot text-primary me-2"></i>ADDRESS</dt>
+                            <dd class="ms-4">MN-12 Lincon Street, NewYork 12356, USA</dd>
+                            <dt><i class="fa-solid fa-phone text-primary me-2"></i>PHONE NUMBER</dt>
+                            <dd class="ms-4"><a href="tel:+1 2345 67890 12" class="text-dark">+1 2345 67890 12</a></dd>
+                            <dt><i class="fa-solid fa-envelope text-primary me-2"></i>EMAIL</dt>
+                            <dd class="ms-4"><a href="mailto:info@example.com" class="text-dark">name@website.com</a></dd>
+                        </dl>
+                    </div>
+                    <div class="col-md-6">
+                        <form class="form_content">
+                            <input type="text" placeholder="Full Name">
+                            <input type="email" placeholder="Email">
+                            <textarea placeholder="Message"></textarea>
+                        </form>
+                        <div class="send_btn d-flex justify-content-end">
+                            <a href="#" class="btn btn-primary rounded-pill px-5">send</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!------------------------------------------------------------ map -------------------------------------------------------->
+        <section class="map section_padding">
+            <div class="container">
+                <div class="row">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d387196.0767083608!2d-74.30915277037441!3d40.6966726870191!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2sin!4v1753626748447!5m2!1sen!2sin"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+            </div>
+        </section>
+    </main>
+
+    <!--------------------------------------------------------------- footer ----------------------------------------------------------------->
+    <footer class="bg-primary py-4 text-white">
+        <div class="footer_bar text-center text-white">
+            <p> © Copyright <a href="#" class="text-white"><strong>Runway</strong></a> . All Rights Reserved.</p>
+            <p>Template by WebThemez</p>
+        </div>
+    </footer>
+
+
+
+    <!-------------------------------------------- popper js cdn --------------------------------------------------->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"
+        integrity="sha512-2rNj2KJ+D8s1ceNasTIex6z4HWyOnEYLVC3FigGOmyQCZc2eBXKgOxQmo3oKLHyfcj53uz4QMsRCWNbLd32Q1g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <!------------------------------------------- bootstrap js cdn ---------------------------------------------------->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"></script>
+
+
+
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        AOS.init();
+    </script>
+
+    <!------------------------------------------------- Swiper JS ------------------------------------------------------>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+
+    <!------------------------------------------------- js link --------------------------------------------------------->
+    <script src="./js/index.js"></script>
+</body>
+
+</html>
